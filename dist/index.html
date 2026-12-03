@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#134d48"><meta name="description" content="臨床技能中心的教材與教具資料庫。">
+  <title>教材總覽｜教研室</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#catalog">跳至教材清單</a>
+<div id="scrim" hidden></div>
+<aside id="sidebar">
+  <div class="identity"><span class="logo" data-icon="logo"></span><div><b>教研室</b><small>教材管理系統</small></div></div>
+  <nav aria-label="教材導覽"><div class="nav-title">工作空間</div><div id="views"></div><div class="nav-title separated">教材分類</div><div id="categories"></div></nav>
+  <div class="local"><span data-icon="drive"></span><div><b>個人教材庫</b><small>資料儲存於此瀏覽器</small></div></div>
+</aside>
+<main>
+  <header><div class="crumb"><button class="icon mobile" id="menu" aria-label="開啟導覽" data-icon="menu"></button><span data-icon="panel"></span> 工作空間 <span class="slash">/</span> <b id="where">教材總覽</b></div><button class="primary" id="new"><span data-icon="plus"></span>新增教材</button></header>
+  <div class="content">
+    <section class="hero" aria-label="臨床教材庫"><div class="hero-copy"><div class="eyebrow"><i></i> CLINICAL SKILLS CENTER</div><h1>臨床教材庫</h1><p>集中管理臨床技能教學的教材與教具。</p></div>
+    <svg class="hero-art" viewBox="0 0 380 180" aria-hidden="true" fill="none"><g stroke="currentColor" opacity=".2"><circle cx="237" cy="84" r="73"/><circle cx="237" cy="84" r="88" stroke-dasharray="2 7"/><path d="M130 84h209M237 -3v174" stroke-dasharray="3 6"/></g><g stroke="#a8e0cd" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" transform="rotate(13 240 88)"><path d="M198 26c-13-1-17 5-16 15l5 29c2 13 11 21 23 21s21-8 24-20l7-30c2-9-2-15-14-16"/><path d="M188 69c3 13 10 21 22 21 13 0 20-7 23-20" stroke-width="7"/><path d="M210 91v18c0 23 13 36 34 36s34-13 34-34V91"/><circle cx="278" cy="79" r="13"/><circle cx="278" cy="79" r="7" opacity=".6"/><path d="M195 26h5m24-1h5" stroke-width="7"/></g><path d="M8 124h54l8-7 6 14 8-32 9 47 7-22h42M306 53h20l6-8 6 16 6-8h36" stroke="currentColor" stroke-width="1.4" opacity=".4"/></svg></section>
+    <section class="stats" aria-label="教材統計"><div><span class="stat-icon mint" data-icon="layers"></span><section><span>教材項目</span><strong id="total">36</strong><small>項</small></section></div><div><span class="stat-icon peach" data-icon="box"></span><section><span>教具總數</span><strong id="quantity">62</strong><small>件</small></section></div><div><span class="stat-icon lilac" data-icon="folder"></span><section><span>教材分類</span><strong id="catcount">6</strong><small>類</small></section></div></section>
+    <section id="catalog"><div class="heading"><h2 id="list-title">全部教材</h2><div class="switch" aria-label="顯示方式"><button class="icon" id="grid" data-icon="grid" aria-label="卡片檢視"></button><button class="icon" id="list" data-icon="list" aria-label="清單檢視"></button></div></div>
+    <div class="filters"><label class="search"><span data-icon="search"></span><input id="search" type="search" aria-label="搜尋教材" placeholder="搜尋教材名稱、廠牌或型號"></label><label class="select"><span data-icon="filter"></span><select id="cat" aria-label="篩選教材分類"></select></label><label class="select"><span data-icon="sort"></span><select id="sort" aria-label="排序方式"><option value="asc">編號由小到大</option><option value="desc">編號由大到小</option><option value="name">名稱排序</option><option value="qty">數量由多到少</option></select></label></div>
+    <div id="summary" aria-live="polite"></div><div id="cards"></div><div id="pagination"></div></section>
+  </div>
+</main>
+<dialog id="modal" aria-labelledby="dialog-title"><div id="dialog-body"></div></dialog>
+<div id="toast" role="status"></div>
+<script src="catalog.js"></script><script src="app.js"></script>
+</body></html>
